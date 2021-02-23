@@ -6,5 +6,5 @@ regularly and I found out HTTPClient cause the crashed as a result very frequent
 I found out this issue could be due to no active data feeds into the function. What I wanted to do now is to use the data fetched from API into a function and feed this same data until new data come again. The data feed will run at few seconds interval thus simulating frequent fetch from the API. I made a progress but unfortunately is very slow. I hope I can settle the issue soon.
 
 # Update
-23/2/2021 - Finished rewritten some part of codes. Now on final testing. Expect some smaller changes in codes.
+23/2/2021 - Finished rewritten some part of codes. Now on final testing. Expect some smaller changes in codes in coming days.
 
