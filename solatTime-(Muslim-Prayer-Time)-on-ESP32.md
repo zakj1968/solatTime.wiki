@@ -8,3 +8,6 @@ I found out this issue could be due to no active data feeds into the function. W
 # Update
 23/2/2021 - Finished rewritten some part of codes. Now on final testing. Expect some smaller changes in codes in coming days.
 
+# Update 
+4/3/2021 - Basic features are working as expected with minor issue to be ironed out later. I'll update about hardware installation here in coming days, in Sya Allah.
+
