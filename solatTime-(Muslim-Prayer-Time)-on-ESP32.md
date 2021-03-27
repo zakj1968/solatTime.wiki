@@ -11,3 +11,8 @@ I found out this issue could be due to no active data feeds into the function. W
 # Update 
 4/3/2021 - Basic features are working as expected with minor issue to be ironed out later. I'll update about hardware installation here in coming days, in Sya Allah.
 
+# Update
+
+27/3/2021 - New features added:
+Configuration parameters for wifi connection and Zone API code via web page. The setup is done once when the gadget moves to new location or if there is changes in wifi parameters. The description how to set it up will be available in the readme section. I may take few days to complete the documentation. 2.Small changes in existing code.
+I would call this as version 2.
