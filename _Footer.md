@@ -1,0 +1,2 @@
+# Update 15/4/2021 Ver 2.1
+I updated server (ESP32) notification when websocket connection is established. Also updated server notification of websocket connection status. During one-time wifi credentials and zone code setup, the server will notify when connection is established.  Please wait for the connection before click on submit button. It also notify if connection failed and when the data is successfully saved. Press ESP32 reset button when the data was successfully saved.
