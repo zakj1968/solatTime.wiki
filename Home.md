@@ -17,3 +17,5 @@ I found out this issue could be due to no active data feeds into the function. W
 Configuration parameters for wifi connection and Zone API code via web page. The setup is done once when the gadget moves to new location or if there is changes in wifi parameters. The description how to set it up will be available in the readme section. I may take few days to complete the documentation. 2.Small changes in existing code.
 I would call this as version 2.
 
+# Update 26/04/2021. Version 2.2
+In this version external rtc (DS3231) is removed. The system time now obtained from NTP server at every time of system restart. The system automatically restarted at 1 am in the morning. Fetched NTP time then update ESP32's internal rtc. 
